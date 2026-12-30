@@ -33,10 +33,9 @@
 	<div
 		class="mt-10 grid justify-items-center gap-5 text-sm text-white/70 md:grid-cols-[1fr_auto_1fr] md:items-center"
 	>
-		<div class="space-y-1 text-center text-balance md:justify-self-start md:text-start">
-			<p>{m.unofficial_line()}</p>
-			<p>{m.fine_built()}</p>
-		</div>
+		<p class="text-center text-balance md:justify-self-start md:text-start">
+			{m.unofficial_line()}
+		</p>
 		<div class="md:col-start-3 md:justify-self-end">
 			<LanguageSwitch />
 		</div>
