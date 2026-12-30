@@ -40,3 +40,13 @@ npm run build
 You can preview the production build with `npm run preview`.
 
 > To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+
+## Signature
+
+The footer and this README are signed by Cookie. How the signature looks and where it goes is defined in the [FluxerDevs/signature](https://github.com/FluxerDevs/signature) repository, which must be used for any change to it. `AGENTS.md` says where each part lives in this project.
+
+---
+
+<a href="https://cookie.fluxer.name"><img src="src/lib/assets/cookie.png" width="24" height="24" align="center" alt=""> made by Cookie</a>
+
+Baked by the community, for the community. Not an official Fluxer project.
