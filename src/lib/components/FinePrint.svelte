@@ -26,7 +26,10 @@
 		</a>
 	</div>
 
-	<!-- Equal side columns keep the signature in the centre of the page. -->
+	<!--
+		The signature is the last item on the page when stacked. On wide screens it shares the row,
+		and equal side columns keep it in the centre.
+	-->
 	<div
 		class="mt-10 grid justify-items-center gap-5 text-sm text-white/70 md:grid-cols-[1fr_auto_1fr] md:items-center"
 	>
@@ -34,9 +37,11 @@
 			<p lang="en">Baked by the community, for the community. Not an official Fluxer project.</p>
 			<p>{m.fine_built()}</p>
 		</div>
-		<CookieMark />
-		<div class="md:justify-self-end">
+		<div class="md:col-start-3 md:justify-self-end">
 			<LanguageSwitch />
+		</div>
+		<div class="md:col-start-2 md:row-start-1">
+			<CookieMark />
 		</div>
 	</div>
 </footer>
