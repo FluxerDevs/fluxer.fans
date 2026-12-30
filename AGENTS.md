@@ -20,6 +20,16 @@ Commit messages follow [Conventional Commits 1.0.0](https://www.conventionalcomm
 - Description is imperative and lowercase, with no trailing period (e.g. `feat(scene): add crowd wave`).
 - Breaking changes use `!` after the type/scope and/or a `BREAKING CHANGE:` footer.
 
+## Signature
+
+This site is signed by Cookie, like the other projects Cookie makes for Fluxer. The signature is the one part they share, so people can tell who made them; everything else about the site keeps its own look.
+
+- The [FluxerDevs/signature](https://github.com/FluxerDevs/signature) repository (private) is the source of truth. Read it before touching the signature, and change the rules, wording, icon or colors there first, never only here.
+- On the site it's `src/lib/components/CookieMark.svelte`, placed once, in the last row of `FinePrint.svelte` with the unofficial line. It's always the last item on the page, or on the same row as the last items when they fit. Don't add it anywhere else on the page.
+- Its text and the unofficial line stay in English on `/es/`, so they're written in the components and not in `messages/`.
+- The icon is `src/lib/assets/cookie.png`, a copy of the one in that repository, and the red is `--color-cookie` in `src/routes/layout.css`.
+- `README.md` ends with the signature too. Keep it last.
+
 ---
 
 You are able to use the Svelte MCP server, where you have access to comprehensive Svelte 5 and SvelteKit documentation. Here's how to use the available tools effectively:

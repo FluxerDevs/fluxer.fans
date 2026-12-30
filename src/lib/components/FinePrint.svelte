@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { m } from '$lib/paraglide/messages';
-	import FanMark from './FanMark.svelte';
+	import CookieMark from './CookieMark.svelte';
 	import LanguageSwitch from './LanguageSwitch.svelte';
 
 	const COMMUNITY_INVITE = 'https://fluxer.gg/dh9m2Iqo';
@@ -26,13 +26,22 @@
 		</a>
 	</div>
 
+	<!--
+		The signature is the last item on the page when stacked. On wide screens it shares the row,
+		and equal side columns keep it in the centre.
+	-->
 	<div
-		class="mt-10 flex flex-col gap-6 text-sm text-white/70 sm:flex-row sm:items-center sm:justify-between"
+		class="mt-10 grid justify-items-center gap-5 text-sm text-white/70 md:grid-cols-[1fr_auto_1fr] md:items-center"
 	>
-		<p class="flex items-center gap-2">
-			<FanMark class="size-5 text-white/80" />
-			<span>{m.fine_built()}</span>
-		</p>
-		<LanguageSwitch />
+		<div class="space-y-1 text-center text-balance md:justify-self-start md:text-start">
+			<p lang="en">Baked by the community, for the community. Not an official Fluxer project.</p>
+			<p>{m.fine_built()}</p>
+		</div>
+		<div class="md:col-start-3 md:justify-self-end">
+			<LanguageSwitch />
+		</div>
+		<div class="md:col-start-2 md:row-start-1">
+			<CookieMark />
+		</div>
 	</div>
 </footer>

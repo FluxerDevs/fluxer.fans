@@ -23,6 +23,9 @@
 	--color-lamp: #ffc46b;
 	--color-lamp-deep: #f29e3d;
 
+	/* Cookie's signature red, in its version for dark backgrounds. */
+	--color-cookie: #e8604c;
+
 	--radius-control: 0.75rem;
 	--radius-card: 1rem;
 	--radius-sheet: 1.5rem;

@@ -24,3 +24,15 @@ test('serves Spanish under /es', async ({ page }) => {
 	await expect(page.locator('html')).toHaveAttribute('lang', 'es');
 	await expect(page.getByRole('heading', { level: 1 })).toContainText('Un club de fans');
 });
+
+test('is signed by Cookie in every language', async ({ page }) => {
+	for (const path of ['/', '/es/']) {
+		await page.goto(path);
+		const footer = page.getByRole('contentinfo');
+		await expect(footer.getByRole('link', { name: 'made by Cookie' })).toHaveAttribute(
+			'href',
+			'https://cookie.fluxer.name'
+		);
+		await expect(footer.getByText('Not an official Fluxer project.')).toBeVisible();
+	}
+});
