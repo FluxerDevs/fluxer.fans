@@ -26,13 +26,16 @@ test('serves Spanish under /es', async ({ page }) => {
 });
 
 test('is signed by Cookie in every language', async ({ page }) => {
-	for (const path of ['/', '/es/']) {
+	for (const [path, line] of [
+		['/', 'This project is not run by, endorsed by, or affiliated with Fluxer Platform AB.'],
+		['/es/', 'Este proyecto no está gestionado ni respaldado por Fluxer Platform AB']
+	]) {
 		await page.goto(path);
 		const footer = page.getByRole('contentinfo');
 		await expect(footer.getByRole('link', { name: 'made by Cookie' })).toHaveAttribute(
 			'href',
 			'https://cookie.fluxer.name'
 		);
-		await expect(footer.getByText('Not an official Fluxer project.')).toBeVisible();
+		await expect(footer.getByText(line)).toBeVisible();
 	}
 });

@@ -49,4 +49,4 @@ The footer and this README are signed by Cookie. How the signature looks and whe
 
 <a href="https://cookie.fluxer.name"><img src="src/lib/assets/cookie.png" width="24" height="24" align="center" alt=""> made by Cookie</a>
 
-Baked by the community, for the community. Not an official Fluxer project.
+Baked by the community, for the community. This project is not run by, endorsed by, or affiliated with Fluxer Platform AB.

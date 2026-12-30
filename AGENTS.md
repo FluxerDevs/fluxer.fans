@@ -26,7 +26,7 @@ This site is signed by Cookie, like the other projects Cookie makes for Fluxer. 
 
 - The [FluxerDevs/signature](https://github.com/FluxerDevs/signature) repository (private) is the source of truth. Read it before touching the signature, and change the rules, wording, icon or colors there first, never only here.
 - On the site it's `src/lib/components/CookieMark.svelte`, placed once, in the last row of `FinePrint.svelte` with the unofficial line. It's always the last item on the page, or on the same row as the last items when they fit. Don't add it anywhere else on the page.
-- Its text and the unofficial line stay in English on `/es/`, so they're written in the components and not in `messages/`.
+- Its text stays in English on `/es/`, so it's written in the component and not in `messages/`. The unofficial line is translated: it's `unofficial_line` in `messages/`, with the exact English and Spanish words from that repository.
 - The icon is `src/lib/assets/cookie.png`, a copy of the one in that repository, and the red is `--color-cookie` in `src/routes/layout.css`.
 - `README.md` ends with the signature too. Keep it last.
 
